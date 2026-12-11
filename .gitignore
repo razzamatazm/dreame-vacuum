@@ -5,3 +5,6 @@
 /env
 *.zip
 .idea
+__pycache__/
+*.pyc
+dev/live-backup/
